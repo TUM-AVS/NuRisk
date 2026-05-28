@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Editor / OS noise
+.vscode/
+.idea/
+.DS_Store
+
+# Output of the pipeline (regenerated locally; the curated artefact lives on HF)
+logs_new/
+qwen_finetune_output/
+temp_vqa_upload/
+*.parquet

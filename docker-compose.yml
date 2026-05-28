@@ -1,0 +1,41 @@
+version: '3.8'
+
+services:
+  nurisk-train:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: nurisk-train:latest
+    container_name: nurisk-train
+
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+
+    environment:
+      - CUDA_VISIBLE_DEVICES=0
+      - WANDB_PROJECT=nurisk
+      - PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
+      # - HF_TOKEN=...  # set in a .env file if you push to the Hub
+
+    volumes:
+      # Code: mount the repo into /workspace/NuRisk
+      - .:/workspace/NuRisk
+      # Upstream Qwen-VL-Series-Finetune training code (clone it next to this repo,
+      # see training/README.md):
+      - ../Qwen-VL-Series-Finetune:/workspace/Qwen-VL-Series-Finetune
+      # Training outputs (persistent on host):
+      - ./output:/workspace/output
+      - ./checkpoints:/workspace/checkpoints
+      # Hugging Face cache (avoid re-downloading models/datasets):
+      - ~/.cache/huggingface:/root/.cache/huggingface
+
+    network_mode: host
+    stdin_open: true
+    tty: true
+    shm_size: '32gb'
+    working_dir: /workspace/NuRisk

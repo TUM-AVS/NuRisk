@@ -1,0 +1,1093 @@
+# CommonRoad collision-prone scenario pool used in NuRisk data preparation.
+# Total candidates fed to stage 1 (Frenetix Motion Planner): 1083
+# Scenarios that survived stages 1-5 and appear in the published
+# Yuan-avs/Nurisk fine-tuning dataset: 888 (marked with " *" below).
+#
+# Each ID is the basename (without .xml extension) of a CommonRoad
+# scenario downloadable from the official CommonRoad scenario database:
+# https://commonroad.in.tum.de/scenarios/
+# Total VQA samples produced: 63,745 (57,370 train / 6,375 eval).
+
+ARG_Carcarana-1_5_T-1 *
+ARG_Carcarana-1_8_T-1 *
+ARG_Carcarana-3_3_T-1 *
+ARG_Carcarana-5_2_T-1 *
+BEL_Antwerp-10_13_T-1 *
+BEL_Antwerp-13_5_T-1 *
+BEL_Antwerp-19_3_T-1 *
+BEL_Antwerp-1_11_T-1 *
+BEL_Antwerp-1_3_T-1 *
+BEL_Antwerp-23_6_T-1
+BEL_Antwerp-27_1_T-1 *
+BEL_Antwerp-28_3_T-1 *
+BEL_Antwerp-45_3_T-1 *
+BEL_Antwerp-45_7_T-1 *
+BEL_Antwerp-54_1_T-1 *
+BEL_Antwerp-5_16_T-1 *
+BEL_Brussels-11_24_T-1 *
+BEL_Brussels-13_4_T-1
+BEL_Brussels-13_7_T-1
+BEL_Brussels-48_2_T-1 *
+BEL_Brussels-4_1_T-1 *
+BEL_Brussels-51_2_T-1 *
+BEL_Brussels-52_3_T-1
+BEL_Brussels-63_3_T-1 *
+BEL_Brussels-65_5_T-1 *
+BEL_Brussels-75_10_T-1 *
+BEL_Brussels-82_4_T-1 *
+BEL_Brussels-8_7_T-1 *
+BEL_Leuven-13_1_T-1 *
+BEL_Leuven-19_6_T-1 *
+BEL_Leuven-24_39_T-1 *
+BEL_Leuven-24_40_T-1 *
+BEL_Leuven-24_47_T-1 *
+BEL_Leuven-24_53_T-1 *
+BEL_Leuven-27_1_T-1 *
+BEL_Leuven-34_8_T-1 *
+BEL_Leuven-35_4_T-1 *
+BEL_Leuven-3_12_T-1 *
+BEL_Leuven-45_14_T-1 *
+BEL_Leuven-45_22_T-1 *
+BEL_Leuven-47_25_T-1 *
+BEL_Nivelles-7_4_T-1 *
+BEL_Putte-14_2_T-1
+BEL_Putte-16_3_T-1
+BEL_Putte-5_6_T-1 *
+BEL_Putte-7_2_T-1 *
+BEL_Putte-8_1_T-1
+BEL_Wervik-3_5_T-1 *
+BEL_Zaventem-2_5_T-1
+BEL_Zwevegem-1_4_T-1 *
+BEL_Zwevegem-1_6_T-1 *
+CHN_Beijing-16_8_T-1 *
+CHN_Beijing-17_2_T-1 *
+CHN_Beijing-3_5_T-1 *
+CHN_Qingdao-11_18_T-1 *
+CHN_Qingdao-11_23_T-1 *
+CHN_Qingdao-11_25_T-1 *
+CHN_Qingdao-11_28_T-1 *
+CHN_Qingdao-11_29_T-1 *
+CHN_Qingdao-11_36_T-1 *
+CHN_Qingdao-12_12_T-1 *
+CHN_Qingdao-12_5_T-1 *
+CHN_Qingdao-14_11_T-1 *
+CHN_Qingdao-14_32_T-1 *
+CHN_Qingdao-14_4_T-1 *
+CHN_Qingdao-14_9_T-1 *
+CHN_Qingdao-18_1_T-1 *
+CHN_Qingdao-18_2_T-1 *
+CHN_Qingdao-33_14_T-1 *
+CHN_Qingdao-33_1_T-1 *
+CHN_Qingdao-3_41_T-1 *
+CHN_Qingdao-5_4_T-1 *
+CHN_Qingdao-5_51_T-1 *
+CHN_Qingdao-5_58_T-1 *
+CHN_Qingdao-5_7_T-1 *
+CHN_Qingdao-7_1_T-1 *
+CHN_Qingdao-8_7_T-1 *
+CHN_Qingdao-8_8_T-1 *
+CHN_Tianjin-10_7_T-1 *
+CHN_Tianjin-12_19_T-1 *
+CHN_Tianjin-12_9_T-1 *
+DEU_Arnstadt-44_1_T-2 *
+DEU_Arnstadt-55_1_T-1 *
+DEU_Aschaffenburg-10_23_T-1 *
+DEU_Aschaffenburg-10_28_T-1 *
+DEU_Aschaffenburg-10_2_T-1 *
+DEU_Aschaffenburg-10_4_T-1 *
+DEU_Aschaffenburg-10_6_T-1 *
+DEU_Aschaffenburg-14_3_T-1 *
+DEU_Aschaffenburg-15_21_T-1 *
+DEU_Aschaffenburg-15_26_T-1 *
+DEU_Aschaffenburg-16_2_T-1 *
+DEU_Aschaffenburg-20_2_T-1 *
+DEU_Aschaffenburg-21_21_T-1 *
+DEU_Aschaffenburg-21_6_T-1 *
+DEU_Aschaffenburg-21_7_T-1 *
+DEU_Aschaffenburg-22_1_T-1 *
+DEU_Aschaffenburg-23_16_T-1 *
+DEU_Aschaffenburg-23_3_T-1 *
+DEU_Aschaffenburg-27_2_T-1 *
+DEU_Aschaffenburg-31_10_T-1 *
+DEU_Aschaffenburg-31_9_T-1 *
+DEU_Aschaffenburg-36_10_T-1 *
+DEU_Aschaffenburg-36_3_T-1 *
+DEU_Aschaffenburg-36_8_T-1
+DEU_Aschaffenburg-37_2_T-1 *
+DEU_Aschaffenburg-40_1_T-1 *
+DEU_Aschaffenburg-41_15_T-1 *
+DEU_Aschaffenburg-41_18_T-1 *
+DEU_Aschaffenburg-41_21_T-1 *
+DEU_Aschaffenburg-41_22_T-1 *
+DEU_Aschaffenburg-41_24_T-1 *
+DEU_Aschaffenburg-58_7_T-1 *
+DEU_B471-1_1_T-1 *
+DEU_Backnang-2_1_T-1 *
+DEU_Backnang-9_1_T-1 *
+DEU_BadAibling-35_1_T-1 *
+DEU_BadAibling-41_1_T-9 *
+DEU_Bebra-19_1_T-1 *
+DEU_Bebra-30_1_T-1 *
+DEU_Bebra-40_1_T-1 *
+DEU_Bebra-43_1_T-2 *
+DEU_Bebra-47_1_T-2 *
+DEU_Bebra-4_1_T-4 *
+DEU_Bonn-16_24_T-1 *
+DEU_Bonn-17_5_T-1
+DEU_Bonn-17_7_T-1 *
+DEU_Bonn-19_2_T-1 *
+DEU_Bonn-22_13_T-1 *
+DEU_Bonn-22_9_T-1 *
+DEU_Bonn-24_9_T-1 *
+DEU_Bonn-29_5_T-1 *
+DEU_Bonn-2_13_T-1 *
+DEU_Bonn-2_17_T-1 *
+DEU_Bonn-35_11_T-1 *
+DEU_Bonn-35_16_T-1 *
+DEU_Bonn-37_7_T-1 *
+DEU_Bonn-38_18_T-1 *
+DEU_Bonn-38_9_T-1 *
+DEU_Bonn-51_3_T-1 *
+DEU_Bonn-7_5_T-1 *
+DEU_Bremen-10_19_T-1 *
+DEU_Bremen-10_24_T-1 *
+DEU_Bremen-10_32_T-1 *
+DEU_Bremen-10_35_T-1 *
+DEU_Bremen-10_3_T-1 *
+DEU_Bremen-10_44_T-1 *
+DEU_Bremen-10_46_T-1 *
+DEU_Bremen-10_47_T-1 *
+DEU_Bremen-10_48_T-1 *
+DEU_Bremen-19_12_T-1 *
+DEU_Bremen-19_18_T-1 *
+DEU_Bremen-19_26_T-1 *
+DEU_Bremen-19_29_T-1 *
+DEU_Bremen-1_10_T-1 *
+DEU_Bremen-1_20_T-1 *
+DEU_Bremen-1_35_T-1 *
+DEU_Bremen-1_47_T-1 *
+DEU_Bremen-1_4_T-1 *
+DEU_Bremen-20_11_T-1 *
+DEU_Bremen-20_2_T-1 *
+DEU_Bremen-20_3_T-1 *
+DEU_Bremen-22_17_T-1 *
+DEU_Bremen-27_25_T-1 *
+DEU_Bremen-28_13_T-1 *
+DEU_Bremen-33_18_T-1 *
+DEU_Bremen-33_19_T-1 *
+DEU_Bremen-33_25_T-1 *
+DEU_Bremen-33_26_T-1 *
+DEU_Bremen-33_32_T-1
+DEU_Bremen-33_33_T-1 *
+DEU_Bremen-33_34_T-1 *
+DEU_Bremen-33_6_T-1 *
+DEU_Bremen-41_3_T-1
+DEU_Bremen-45_21_T-1 *
+DEU_Bremen-45_25_T-1 *
+DEU_Bremen-7_12_T-1 *
+DEU_Bremen-7_23_T-1 *
+DEU_Bremen-7_28_T-1 *
+DEU_Bremen-9_17_T-1 *
+DEU_Bremen-9_18_T-1 *
+DEU_Bremen-9_43_T-1 *
+DEU_Bremen-9_57_T-1 *
+DEU_Damme-2_1_T-1 *
+DEU_Damme-50_1_T-1 *
+DEU_Flensburg-2_1_T-1
+DEU_Flensburg-40_1_T-1 *
+DEU_Flensburg-60_1_T-1 *
+DEU_Flensburg-62_1_T-1 *
+DEU_Flensburg-86_1_T-1 *
+DEU_Goeppingen-16_1_T-3 *
+DEU_Goeppingen-19_1_T-7 *
+DEU_Goeppingen-40_1_T-1 *
+DEU_Goeppingen-48_1_T-6 *
+DEU_Goeppingen-50_1_T-1 *
+DEU_Goeppingen-50_1_T-4 *
+DEU_Goeppingen-52_1_T-3 *
+DEU_Goeppingen-63_1_T-5 *
+DEU_Goeppingen-67_1_T-3 *
+DEU_Goeppingen-68_1_T-5 *
+DEU_Goeppingen-70_1_T-1 *
+DEU_Goeppingen-72_1_T-1 *
+DEU_Goeppingen-78_1_T-1 *
+DEU_Goeppingen-81_1_T-2 *
+DEU_Goeppingen-86_1_T-5 *
+DEU_Goeppingen-89_1_T-2 *
+DEU_Guetersloh-11_3_T-1 *
+DEU_Guetersloh-14_3_T-1 *
+DEU_Guetersloh-1_1_T-1 *
+DEU_Guetersloh-24_2_T-1 *
+DEU_Guetersloh-30_2_T-1
+DEU_Guetersloh-32_1_T-1
+DEU_Guetersloh-32_2_T-1
+DEU_Guetersloh-39_2_T-1 *
+DEU_Guetersloh-40_1_T-1
+DEU_Guetersloh-5_2_T-1
+DEU_Guetersloh-9_3_T-1
+DEU_Hanover-12_11_T-1 *
+DEU_Hanover-15_10_T-1 *
+DEU_Hanover-15_12_T-1 *
+DEU_Hanover-16_27_T-1 *
+DEU_Hanover-16_46_T-1 *
+DEU_Hanover-16_54_T-1 *
+DEU_Hanover-18_1_T-1 *
+DEU_Hanover-26_15_T-1 *
+DEU_Hanover-35_14_T-1 *
+DEU_Hanover-35_9_T-1 *
+DEU_Hanover-38_15_T-1 *
+DEU_Hanover-38_18_T-1 *
+DEU_Hanover-38_19_T-1 *
+DEU_Hanover-38_22_T-1 *
+DEU_Hanover-38_24_T-1 *
+DEU_Hanover-38_48_T-1 *
+DEU_Hanover-38_8_T-1 *
+DEU_Hanover-44_15_T-1 *
+DEU_Hanover-44_28_T-1 *
+DEU_Hanover-44_32_T-1 *
+DEU_Hanover-44_37_T-1 *
+DEU_Hanover-44_39_T-1
+DEU_Hanover-44_45_T-1 *
+DEU_Hanover-44_47_T-1 *
+DEU_Hanover-45_10_T-1 *
+DEU_Hanover-45_11_T-1 *
+DEU_Hanover-45_17_T-1 *
+DEU_Hanover-45_22_T-1 *
+DEU_Hanover-45_24_T-1 *
+DEU_Hanover-5_17_T-1 *
+DEU_Hanover-64_1_T-1 *
+DEU_Hennigsdorf-10_2_T-1
+DEU_Hennigsdorf-13_1_T-1
+DEU_Hennigsdorf-13_2_T-1 *
+DEU_Hennigsdorf-5_4_T-1 *
+DEU_Hennigsdorf-9_4_T-1 *
+DEU_Ibbenbueren-11_3_T-1 *
+DEU_Ibbenbueren-15_1_T-1
+DEU_Ibbenbueren-6_5_T-1
+DEU_Ibbenbueren-7_1_T-1
+DEU_Ibbenbueren-8_3_T-1
+DEU_Kempten-13_11_T-1 *
+DEU_Kempten-13_8_T-1 *
+DEU_Kempten-1_17_T-1 *
+DEU_Kempten-21_9_T-1 *
+DEU_Kempten-25_7_T-1 *
+DEU_Kempten-26_2_T-1 *
+DEU_Kempten-2_4_T-1 *
+DEU_Kempten-35_7_T-1 *
+DEU_Kempten-45_1_T-1 *
+DEU_Kempten-59_2_T-1 *
+DEU_Kempten-65_1_T-1 *
+DEU_Kiel-12_26_T-1 *
+DEU_Kiel-12_27_T-1 *
+DEU_Kiel-12_30_T-1 *
+DEU_Kiel-18_10_T-1 *
+DEU_Kiel-18_16_T-1 *
+DEU_Kiel-19_11_T-1 *
+DEU_Kiel-26_1_T-1
+DEU_Kiel-26_2_T-1
+DEU_Kiel-26_3_T-1
+DEU_Kiel-27_13_T-1 *
+DEU_Kiel-27_1_T-1 *
+DEU_Kiel-28_15_T-1 *
+DEU_Kiel-28_1_T-1 *
+DEU_Kiel-28_7_T-1 *
+DEU_Kiel-2_34_T-1 *
+DEU_Kiel-31_4_T-1 *
+DEU_Kiel-3_11_T-1 *
+DEU_Kiel-3_12_T-1 *
+DEU_Kiel-3_2_T-1 *
+DEU_Kiel-3_7_T-1 *
+DEU_Kiel-42_17_T-1 *
+DEU_Kiel-43_31_T-1
+DEU_Kiel-43_52_T-1 *
+DEU_Kiel-45_9_T-1 *
+DEU_Kiel-49_3_T-1 *
+DEU_Kiel-50_38_T-1 *
+DEU_Kiel-50_4_T-1 *
+DEU_Kiel-52_17_T-1 *
+DEU_Kiel-52_18_T-1 *
+DEU_Kiel-52_2_T-1 *
+DEU_Kiel-52_41_T-1 *
+DEU_Kiel-55_50_T-1 *
+DEU_Kitzingen-13_1_T-12 *
+DEU_Kitzingen-16_1_T-1 *
+DEU_Kitzingen-19_1_T-1 *
+DEU_Kitzingen-31_1_T-6
+DEU_Kitzingen-32_1_T-8 *
+DEU_Kitzingen-3_1_T-4 *
+DEU_Kitzingen-49_1_T-1 *
+DEU_Kitzingen-49_1_T-4 *
+DEU_Kitzingen-49_1_T-5 *
+DEU_Kleinmachnow-21_1_T-2 *
+DEU_Leipzig-13_15_T-1 *
+DEU_Leipzig-13_19_T-1 *
+DEU_Leipzig-13_30_T-1 *
+DEU_Leipzig-13_35_T-1 *
+DEU_Leipzig-13_3_T-1 *
+DEU_Leipzig-13_7_T-1 *
+DEU_Leipzig-15_10_T-1 *
+DEU_Leipzig-15_9_T-1 *
+DEU_Leipzig-19_1_T-1 *
+DEU_Leipzig-23_4_T-1 *
+DEU_Leipzig-29_21_T-1 *
+DEU_Leipzig-29_27_T-1 *
+DEU_Leipzig-2_23_T-1 *
+DEU_Leipzig-2_7_T-1 *
+DEU_Leipzig-33_3_T-1
+DEU_Leipzig-37_2_T-1 *
+DEU_Leipzig-37_3_T-1 *
+DEU_Leipzig-37_8_T-1 *
+DEU_Leipzig-39_10_T-1 *
+DEU_Leipzig-39_5_T-1 *
+DEU_Leipzig-39_9_T-1 *
+DEU_Leipzig-3_1_T-1 *
+DEU_Leipzig-3_25_T-1 *
+DEU_Leipzig-3_32_T-1 *
+DEU_Leipzig-3_3_T-1 *
+DEU_Leipzig-55_11_T-1 *
+DEU_Leipzig-55_22_T-1 *
+DEU_Leipzig-55_25_T-1 *
+DEU_Leipzig-55_26_T-1 *
+DEU_Leipzig-55_2_T-1 *
+DEU_Leipzig-55_34_T-1 *
+DEU_Leipzig-55_52_T-1 *
+DEU_Leipzig-55_54_T-1 *
+DEU_Leipzig-55_56_T-1 *
+DEU_Leipzig-55_60_T-1 *
+DEU_Leipzig-55_61_T-1 *
+DEU_Leipzig-55_6_T-1 *
+DEU_Leipzig-56_3_T-1
+DEU_Leipzig-59_39_T-1 *
+DEU_Leipzig-59_48_T-1 *
+DEU_Leipzig-59_49_T-1 *
+DEU_Leipzig-5_20_T-1 *
+DEU_Leipzig-5_23_T-1 *
+DEU_Leipzig-5_27_T-1 *
+DEU_Leipzig-5_2_T-1 *
+DEU_Leipzig-5_34_T-1 *
+DEU_Leipzig-5_40_T-1 *
+DEU_Leipzig-5_48_T-1 *
+DEU_Leipzig-5_59_T-1 *
+DEU_Leipzig-63_20_T-1 *
+DEU_Leipzig-63_24_T-1 *
+DEU_Leipzig-63_26_T-1 *
+DEU_Leipzig-63_2_T-1 *
+DEU_Leipzig-63_5_T-1 *
+DEU_Leipzig-6_4_T-1 *
+DEU_Leipzig-6_8_T-1 *
+DEU_Leipzig-8_1_T-1 *
+DEU_Leipzig-8_22_T-1 *
+DEU_Leipzig-9_23_T-1 *
+DEU_Lengede-10_1_T-10 *
+DEU_Lengede-10_1_T-2 *
+DEU_Lengede-10_1_T-3 *
+DEU_Lengede-17_1_T-1 *
+DEU_Lengede-26_1_T-4 *
+DEU_Lengede-29_1_T-6 *
+DEU_Lengede-3_1_T-5 *
+DEU_Lengede-44_1_T-6 *
+DEU_Lengede-56_1_T-4 *
+DEU_Lengede-8_1_T-3 *
+DEU_Lohmar-15_1_T-1 *
+DEU_Lohmar-21_1_T-1 *
+DEU_Lohmar-25_1_T-1 *
+DEU_Lohmar-28_1_T-1 *
+DEU_Lohmar-43_1_T-1 *
+DEU_Lohmar-52_1_T-1 *
+DEU_Meckenheim-4_3_T-1 *
+DEU_Memmingen-109_1_T-1 *
+DEU_Memmingen-111_1_T-2 *
+DEU_Memmingen-115_1_T-2 *
+DEU_Memmingen-121_1_T-3 *
+DEU_Memmingen-129_1_T-3 *
+DEU_Memmingen-132_1_T-6 *
+DEU_Memmingen-138_1_T-4 *
+DEU_Memmingen-150_1_T-2 *
+DEU_Memmingen-163_1_T-4 *
+DEU_Memmingen-169_1_T-3 *
+DEU_Memmingen-175_1_T-2 *
+DEU_Memmingen-178_1_T-6 *
+DEU_Memmingen-186_1_T-3 *
+DEU_Memmingen-189_1_T-2 *
+DEU_Memmingen-192_1_T-1 *
+DEU_Memmingen-1_1_T-2 *
+DEU_Memmingen-1_1_T-5 *
+DEU_Memmingen-21_1_T-3 *
+DEU_Memmingen-48_1_T-3 *
+DEU_Memmingen-69_1_T-6 *
+DEU_Memmingen-77_1_T-1 *
+DEU_Memmingen-84_1_T-1 *
+DEU_Memmingen-92_1_T-1 *
+DEU_Memmingen-96_1_T-1 *
+DEU_Moabit-1_2_T-1 *
+DEU_Moabit-5_3_T-1 *
+DEU_Moabit-6_2_T-1
+DEU_Moelln-10_1_T-1
+DEU_Moelln-10_5_T-1 *
+DEU_Moelln-3_4_T-1 *
+DEU_Muehlhausen-10_5_T-1
+DEU_Muehlhausen-14_2_T-1 *
+DEU_Muehlhausen-2_2_T-1 *
+DEU_Muehlhausen-7_3_T-1
+DEU_Nuremberg-10_31_T-1 *
+DEU_Nuremberg-10_34_T-1 *
+DEU_Nuremberg-10_3_T-1 *
+DEU_Nuremberg-10_9_T-1 *
+DEU_Nuremberg-14_21_T-1 *
+DEU_Nuremberg-14_7_T-1 *
+DEU_Nuremberg-15_5_T-1 *
+DEU_Nuremberg-16_13_T-1 *
+DEU_Nuremberg-24_11_T-1 *
+DEU_Nuremberg-24_13_T-1 *
+DEU_Nuremberg-24_23_T-1 *
+DEU_Nuremberg-24_31_T-1 *
+DEU_Nuremberg-24_8_T-1 *
+DEU_Nuremberg-27_1_T-1 *
+DEU_Nuremberg-28_3_T-1 *
+DEU_Nuremberg-29_9_T-1 *
+DEU_Nuremberg-2_11_T-1 *
+DEU_Nuremberg-2_21_T-1 *
+DEU_Nuremberg-2_56_T-1 *
+DEU_Nuremberg-30_6_T-1 *
+DEU_Nuremberg-35_2_T-1 *
+DEU_Nuremberg-41_10_T-1 *
+DEU_Nuremberg-41_6_T-1 *
+DEU_Nuremberg-47_2_T-1 *
+DEU_Nuremberg-51_2_T-1 *
+DEU_Nuremberg-6_13_T-1 *
+DEU_Nuremberg-6_21_T-1 *
+DEU_Nuremberg-6_25_T-1 *
+DEU_Nuremberg-6_29_T-1 *
+DEU_Nuremberg-6_34_T-1 *
+DEU_Nuremberg-9_11_T-1 *
+DEU_Rheinbach-2_4_T-1 *
+DEU_Rheinbach-4_2_T-1 *
+DEU_Salzwedel-111_1_T-5 *
+DEU_Salzwedel-117_1_T-1 *
+DEU_Salzwedel-13_1_T-3 *
+DEU_Salzwedel-25_1_T-4 *
+DEU_Salzwedel-32_1_T-2 *
+DEU_Salzwedel-3_1_T-2 *
+DEU_Salzwedel-40_1_T-2 *
+DEU_Salzwedel-41_1_T-15
+DEU_Salzwedel-41_1_T-16 *
+DEU_Salzwedel-43_1_T-5 *
+DEU_Salzwedel-50_1_T-2 *
+DEU_Salzwedel-54_1_T-1 *
+DEU_Salzwedel-59_1_T-2 *
+DEU_Salzwedel-74_1_T-4 *
+DEU_Salzwedel-80_1_T-2 *
+DEU_Salzwedel-92_1_T-1 *
+DEU_Salzwedel-97_1_T-1 *
+DEU_Schopfloch-4_1_T-4 *
+DEU_Schweitenkirchen-4_1_T-11 *
+DEU_Schweitenkirchen-4_1_T-3 *
+DEU_Schweitenkirchen-4_1_T-6 *
+DEU_Schweitenkirchen-5_1_T-25 *
+DEU_Schweitenkirchen-5_1_T-26 *
+DEU_Schweitenkirchen-5_1_T-29 *
+DEU_Schweitenkirchen-5_1_T-31 *
+DEU_Schweitenkirchen-5_1_T-36 *
+DEU_Schweitenkirchen-5_1_T-7 *
+DEU_Schwetzingen-101_1_T-1 *
+DEU_Schwetzingen-10_1_T-5 *
+DEU_Schwetzingen-112_1_T-1 *
+DEU_Schwetzingen-124_1_T-3 *
+DEU_Schwetzingen-142_1_T-3 *
+DEU_Schwetzingen-143_1_T-6 *
+DEU_Schwetzingen-157_1_T-1 *
+DEU_Schwetzingen-15_1_T-4 *
+DEU_Schwetzingen-15_1_T-5 *
+DEU_Schwetzingen-15_1_T-8 *
+DEU_Schwetzingen-163_1_T-3
+DEU_Schwetzingen-163_1_T-5 *
+DEU_Schwetzingen-164_1_T-1 *
+DEU_Schwetzingen-171_1_T-3 *
+DEU_Schwetzingen-171_1_T-9
+DEU_Schwetzingen-174_1_T-4 *
+DEU_Schwetzingen-176_1_T-2 *
+DEU_Schwetzingen-180_1_T-1 *
+DEU_Schwetzingen-180_1_T-2 *
+DEU_Schwetzingen-184_1_T-4 *
+DEU_Schwetzingen-25_1_T-1 *
+DEU_Schwetzingen-38_1_T-1 *
+DEU_Schwetzingen-49_1_T-1 *
+DEU_Schwetzingen-65_1_T-5 *
+DEU_Schwetzingen-6_1_T-2 *
+DEU_Schwetzingen-74_1_T-4 *
+DEU_Schwetzingen-78_1_T-1 *
+DEU_Schwetzingen-96_1_T-2 *
+DEU_Schwetzingen-96_1_T-9 *
+DEU_Schwetzingen-98_1_T-1 *
+DEU_Speyer-2_1_T-1
+DEU_Speyer-3_6_T-1
+DEU_Weimar-14_1_T-1 *
+DEU_Weimar-34_1_T-1 *
+DEU_Weimar-54_1_T-1
+DEU_Weimar-57_1_T-1 *
+DEU_Weimar-66_1_T-2 *
+DEU_Weimar-68_1_T-3 *
+DEU_Wolfsburg-13_1_T-3 *
+DEU_Wolfsburg-25_1_T-4 *
+DEU_Wolfsburg-27_1_T-1 *
+DEU_Wolfsburg-27_1_T-2 *
+DEU_Wolfsburg-33_1_T-7
+DEU_Wolfsburg-39_1_T-35
+DEU_Wolfsburg-39_1_T-6
+DEU_Wolfsburg-39_1_T-8
+DEU_Wolfsburg-47_1_T-6
+DEU_Wolfsburg-67_1_T-1
+DEU_Wolfsburg-76_1_T-5 *
+DEU_Wolfsburg-76_1_T-6 *
+DEU_Wolfsburg-78_1_T-1 *
+DEU_Wolfsburg-84_1_T-3 *
+ECU_Quito-17_1_T-1 *
+ECU_Quito-22_1_T-1 *
+ECU_Quito-27_1_T-1 *
+ECU_Quito-29_1_T-4 *
+ECU_Quito-38_1_T-2 *
+ESP_Barcelona-10_18_T-1 *
+ESP_Barcelona-10_27_T-1 *
+ESP_Barcelona-10_29_T-1 *
+ESP_Barcelona-10_30_T-1 *
+ESP_Barcelona-10_33_T-1 *
+ESP_Barcelona-10_35_T-1 *
+ESP_Barcelona-10_44_T-1 *
+ESP_Barcelona-11_40_T-1 *
+ESP_Barcelona-11_43_T-1 *
+ESP_Barcelona-11_49_T-1 *
+ESP_Barcelona-11_58_T-1 *
+ESP_Barcelona-12_21_T-1 *
+ESP_Barcelona-12_34_T-1 *
+ESP_Barcelona-12_43_T-1 *
+ESP_Barcelona-14_53_T-1 *
+ESP_Barcelona-14_8_T-1 *
+ESP_Barcelona-15_16_T-1 *
+ESP_Barcelona-15_26_T-1 *
+ESP_Barcelona-15_29_T-1 *
+ESP_Barcelona-15_42_T-1 *
+ESP_Barcelona-15_49_T-1 *
+ESP_Barcelona-15_62_T-1 *
+ESP_Barcelona-16_1_T-1 *
+ESP_Barcelona-16_26_T-1 *
+ESP_Barcelona-17_7_T-1 *
+ESP_Barcelona-19_22_T-1 *
+ESP_Barcelona-19_26_T-1 *
+ESP_Barcelona-19_30_T-1 *
+ESP_Barcelona-19_31_T-1 *
+ESP_Barcelona-19_38_T-1 *
+ESP_Barcelona-19_5_T-1 *
+ESP_Barcelona-19_8_T-1 *
+ESP_Barcelona-20_13_T-1 *
+ESP_Barcelona-20_19_T-1 *
+ESP_Barcelona-20_25_T-1 *
+ESP_Barcelona-20_26_T-1 *
+ESP_Barcelona-20_36_T-1 *
+ESP_Barcelona-20_3_T-1 *
+ESP_Barcelona-20_43_T-1 *
+ESP_Barcelona-20_9_T-1 *
+ESP_Barcelona-23_10_T-1 *
+ESP_Barcelona-23_2_T-1 *
+ESP_Barcelona-23_33_T-1 *
+ESP_Barcelona-23_8_T-1 *
+ESP_Barcelona-26_10_T-1 *
+ESP_Barcelona-26_17_T-1 *
+ESP_Barcelona-26_41_T-1 *
+ESP_Barcelona-29_17_T-1 *
+ESP_Barcelona-29_24_T-1 *
+ESP_Barcelona-29_33_T-1 *
+ESP_Barcelona-30_1_T-1 *
+ESP_Barcelona-30_32_T-1 *
+ESP_Barcelona-32_17_T-1 *
+ESP_Barcelona-32_52_T-1 *
+ESP_Barcelona-33_2_T-1 *
+ESP_Barcelona-33_40_T-1 *
+ESP_Barcelona-34_29_T-1 *
+ESP_Barcelona-34_55_T-1 *
+ESP_Barcelona-34_56_T-1 *
+ESP_Barcelona-35_16_T-1 *
+ESP_Barcelona-35_17_T-1 *
+ESP_Barcelona-35_18_T-1 *
+ESP_Barcelona-35_19_T-1 *
+ESP_Barcelona-35_20_T-1 *
+ESP_Barcelona-36_11_T-1 *
+ESP_Barcelona-36_27_T-1 *
+ESP_Barcelona-36_34_T-1 *
+ESP_Barcelona-36_37_T-1 *
+ESP_Barcelona-36_51_T-1 *
+ESP_Barcelona-37_21_T-1 *
+ESP_Barcelona-37_31_T-1 *
+ESP_Barcelona-37_39_T-1 *
+ESP_Barcelona-37_48_T-1 *
+ESP_Barcelona-37_52_T-1 *
+ESP_Barcelona-37_59_T-1 *
+ESP_Barcelona-38_13_T-1 *
+ESP_Barcelona-38_15_T-1 *
+ESP_Barcelona-38_16_T-1
+ESP_Barcelona-38_25_T-1
+ESP_Barcelona-38_30_T-1 *
+ESP_Barcelona-38_31_T-1
+ESP_Barcelona-38_45_T-1 *
+ESP_Barcelona-38_50_T-1 *
+ESP_Barcelona-38_52_T-1
+ESP_Barcelona-38_57_T-1 *
+ESP_Barcelona-38_58_T-1
+ESP_Barcelona-38_5_T-1 *
+ESP_Barcelona-38_63_T-1 *
+ESP_Barcelona-39_11_T-1
+ESP_Barcelona-39_12_T-1 *
+ESP_Barcelona-39_17_T-1 *
+ESP_Barcelona-39_27_T-1 *
+ESP_Barcelona-39_41_T-1
+ESP_Barcelona-39_4_T-1 *
+ESP_Barcelona-39_6_T-1 *
+ESP_Barcelona-3_12_T-1 *
+ESP_Barcelona-3_14_T-1 *
+ESP_Barcelona-3_19_T-1 *
+ESP_Barcelona-3_43_T-1 *
+ESP_Barcelona-3_4_T-1 *
+ESP_Barcelona-3_6_T-1 *
+ESP_Barcelona-41_17_T-1
+ESP_Barcelona-41_27_T-1
+ESP_Barcelona-41_7_T-1 *
+ESP_Barcelona-44_11_T-1 *
+ESP_Barcelona-44_19_T-1
+ESP_Barcelona-44_21_T-1 *
+ESP_Barcelona-44_24_T-1
+ESP_Barcelona-44_27_T-1 *
+ESP_Barcelona-44_30_T-1
+ESP_Barcelona-44_33_T-1 *
+ESP_Barcelona-44_45_T-1 *
+ESP_Barcelona-44_49_T-1 *
+ESP_Barcelona-44_57_T-1
+ESP_Barcelona-44_5_T-1
+ESP_Barcelona-44_7_T-1 *
+ESP_Barcelona-44_8_T-1 *
+ESP_Barcelona-46_1_T-1 *
+ESP_Barcelona-49_11_T-1 *
+ESP_Barcelona-49_21_T-1 *
+ESP_Barcelona-49_39_T-1
+ESP_Barcelona-49_41_T-1 *
+ESP_Barcelona-49_46_T-1 *
+ESP_Barcelona-50_6_T-1
+ESP_Barcelona-50_8_T-1 *
+ESP_Barcelona-52_3_T-1
+ESP_Barcelona-52_41_T-1
+ESP_Barcelona-55_3_T-1 *
+ESP_Barcelona-58_44_T-1 *
+ESP_Barcelona-58_56_T-1
+ESP_Barcelona-5_21_T-1 *
+ESP_Barcelona-5_45_T-1 *
+ESP_Barcelona-5_5_T-1
+ESP_Barcelona-60_27_T-1
+ESP_Barcelona-61_19_T-1 *
+ESP_Barcelona-61_27_T-1
+ESP_Barcelona-61_9_T-1 *
+ESP_Barcelona-62_24_T-1 *
+ESP_Barcelona-62_26_T-1 *
+ESP_Barcelona-62_2_T-1 *
+ESP_Barcelona-64_26_T-1 *
+ESP_Barcelona-64_9_T-1 *
+ESP_Barcelona-67_18_T-1 *
+ESP_Barcelona-67_32_T-1
+ESP_Barcelona-67_3_T-1 *
+ESP_Barcelona-68_1_T-1
+ESP_Barcelona-68_3_T-1 *
+ESP_Barcelona-68_7_T-1 *
+ESP_Barcelona-68_8_T-1 *
+ESP_Barcelona-6_18_T-1
+ESP_Barcelona-6_54_T-1 *
+ESP_Barcelona-6_5_T-1 *
+ESP_Barcelona-6_61_T-1
+ESP_Barcelona-6_6_T-1
+ESP_Barcelona-71_17_T-1
+ESP_Barcelona-71_7_T-1 *
+ESP_Barcelona-71_9_T-1
+ESP_Barcelona-72_5_T-1 *
+ESP_Barcelona-7_27_T-1 *
+ESP_Barcelona-7_2_T-1 *
+ESP_Barcelona-7_38_T-1
+ESP_Barcelona-7_40_T-1
+ESP_Barcelona-7_45_T-1 *
+ESP_Barcelona-7_49_T-1
+ESP_Barcelona-7_51_T-1 *
+ESP_Barcelona-7_58_T-1
+ESP_Barcelona-7_7_T-1 *
+ESP_Barcelona-8_13_T-1 *
+ESP_Barcelona-8_19_T-1 *
+ESP_Barcelona-8_36_T-1 *
+ESP_Barcelona-8_49_T-1
+ESP_Barcelona-8_58_T-1 *
+ESP_Barcelona-8_64_T-1
+ESP_Barcelona-8_6_T-1
+ESP_Barcelona-9_18_T-1
+ESP_Barcelona-9_26_T-1 *
+ESP_Barcelona-9_9_T-1
+ESP_Bilbao-13_20_T-1 *
+ESP_Bilbao-13_25_T-1 *
+ESP_Bilbao-13_29_T-1
+ESP_Bilbao-14_4_T-1
+ESP_Bilbao-14_7_T-1 *
+ESP_Bilbao-19_23_T-1 *
+ESP_Bilbao-20_15_T-1 *
+ESP_Bilbao-20_16_T-1 *
+ESP_Bilbao-20_3_T-1 *
+ESP_Bilbao-20_5_T-1 *
+ESP_Bilbao-22_4_T-1
+ESP_Bilbao-23_16_T-1 *
+ESP_Bilbao-24_10_T-1 *
+ESP_Bilbao-24_15_T-1 *
+ESP_Bilbao-24_21_T-1 *
+ESP_Bilbao-24_4_T-1
+ESP_Bilbao-29_1_T-1 *
+ESP_Bilbao-30_21_T-1 *
+ESP_Bilbao-37_18_T-1 *
+ESP_Bilbao-37_8_T-1 *
+ESP_Bilbao-3_3_T-1
+ESP_Bilbao-52_5_T-1
+ESP_Bilbao-52_7_T-1 *
+ESP_Bilbao-52_9_T-1
+ESP_Bilbao-6_21_T-1 *
+ESP_Bilbao-6_9_T-1 *
+ESP_Bilbao-7_3_T-1 *
+ESP_Bilbao-7_4_T-1
+ESP_Cambre-2_2_T-1 *
+ESP_Ceuta-4_3_T-1 *
+ESP_Ceuta-5_1_T-1
+ESP_Ceuta-5_2_T-1
+ESP_PriegodeCordoba-2_3_T-1
+ESP_Requena-6_1_T-1 *
+ESP_SantBoideLlobregat-11_4_T-1 *
+ESP_SantBoideLlobregat-14_4_T-1
+ESP_SantBoideLlobregat-22_3_T-1
+ESP_SantBoideLlobregat-23_2_T-1 *
+ESP_SantBoideLlobregat-8_2_T-1 *
+ESP_Toledo-11_4_T-1
+ESP_Toledo-7_4_T-1
+ESP_Toledo-8_3_T-1
+ESP_Vigo-105_1_T-1 *
+ESP_Vigo-12_13_T-1 *
+ESP_Vigo-12_16_T-1 *
+ESP_Vigo-12_26_T-1 *
+ESP_Vigo-12_29_T-1 *
+ESP_Vigo-12_2_T-1 *
+ESP_Vigo-19_12_T-1
+ESP_Vigo-19_20_T-1 *
+ESP_Vigo-19_4_T-1 *
+ESP_Vigo-19_5_T-1
+ESP_Vigo-27_6_T-1
+ESP_Vigo-33_4_T-1 *
+ESP_Vigo-43_13_T-1 *
+ESP_Vigo-43_7_T-1 *
+ESP_Vigo-46_4_T-1 *
+ESP_Vigo-46_5_T-1 *
+ESP_Vigo-4_11_T-1 *
+ESP_Vigo-4_17_T-1 *
+ESP_Vigo-4_20_T-1 *
+ESP_Vigo-4_7_T-1
+ESP_Vigo-51_3_T-1
+ESP_Vigo-56_10_T-1 *
+ESP_Vigo-56_25_T-1 *
+ESP_Vigo-56_32_T-1 *
+ESP_Vigo-56_33_T-1 *
+ESP_Vigo-56_40_T-1 *
+ESP_Vigo-56_52_T-1
+ESP_Vigo-56_55_T-1 *
+ESP_Vigo-56_57_T-1 *
+ESP_Vigo-56_5_T-1 *
+ESP_Vigo-59_17_T-1 *
+ESP_Vigo-59_30_T-1 *
+ESP_Vigo-59_4_T-1 *
+ESP_Vigo-59_9_T-1 *
+ESP_Vigo-63_4_T-1 *
+ESP_Vigo-63_8_T-1 *
+ESP_Vigo-6_3_T-1 *
+ESP_Vigo-70_2_T-1 *
+ESP_Vigo-70_3_T-1 *
+ESP_Vigo-73_3_T-1 *
+ESP_Vigo-77_3_T-1 *
+ESP_Vigo-78_10_T-1 *
+ESP_Vigo-7_11_T-1 *
+ESP_Vigo-7_13_T-1 *
+ESP_Vigo-91_8_T-1
+ESP_Vigo-93_34_T-1
+ESP_Vigo-99_18_T-1
+ESP_Vigo-99_21_T-1
+ESP_Vigo-99_23_T-1 *
+ESP_Vigo-99_28_T-1 *
+ESP_Vigo-99_2_T-1 *
+ESP_Vigo-99_34_T-1
+ESP_Vigo-99_8_T-1 *
+ESP_Vigo-9_7_T-1 *
+FRA_Anglet-4_5_T-1
+FRA_Dijon-12_9_T-1 *
+FRA_Dijon-13_19_T-1
+FRA_Dijon-13_1_T-1
+FRA_Dijon-13_2_T-1 *
+FRA_Dijon-13_31_T-1 *
+FRA_Dijon-13_7_T-1 *
+FRA_Dijon-14_2_T-1 *
+FRA_Dijon-17_4_T-1
+FRA_Dijon-17_8_T-1 *
+FRA_Dijon-24_11_T-1
+FRA_Dijon-24_4_T-1 *
+FRA_Dijon-28_4_T-1 *
+FRA_Dijon-33_14_T-1 *
+FRA_Dijon-33_2_T-1 *
+FRA_Dijon-35_1_T-1 *
+FRA_Dijon-3_4_T-1 *
+FRA_Dijon-3_5_T-1
+FRA_Dijon-7_32_T-1
+FRA_Dijon-9_14_T-1 *
+FRA_Dijon-9_2_T-1 *
+FRA_Lyon-27_1_T-1
+FRA_Lyon-28_1_T-2
+FRA_Lyon-36_1_T-3 *
+FRA_Lyon-40_1_T-16 *
+FRA_Miramas-7_3_T-1 *
+FRA_MoissyCramayel-3_4_T-1
+FRA_MoissyCramayel-3_8_T-1
+FRA_MoissyCramayel-3_9_T-1
+FRA_Nancy-18_1_T-1 *
+FRA_Nancy-18_6_T-1 *
+FRA_Nancy-19_4_T-1
+FRA_Nancy-29_15_T-1
+FRA_Nancy-29_20_T-1 *
+FRA_Nancy-29_2_T-1 *
+FRA_Nancy-34_6_T-1
+FRA_Nancy-61_11_T-1 *
+FRA_Nancy-66_1_T-1 *
+FRA_Nancy-8_12_T-1
+FRA_Nancy-8_3_T-1 *
+FRA_Sete-1_1_T-1
+GRC_ArchaioLimani-101_1_T-2 *
+GRC_ArchaioLimani-101_1_T-5 *
+GRC_ArchaioLimani-102_1_T-5 *
+GRC_ArchaioLimani-107_1_T-16 *
+GRC_ArchaioLimani-109_1_T-6 *
+GRC_ArchaioLimani-118_1_T-4 *
+GRC_ArchaioLimani-121_1_T-33
+GRC_ArchaioLimani-13_1_T-15 *
+GRC_ArchaioLimani-150_1_T-7 *
+GRC_ArchaioLimani-151_1_T-42 *
+GRC_ArchaioLimani-18_1_T-15 *
+GRC_ArchaioLimani-23_1_T-4 *
+GRC_ArchaioLimani-29_1_T-1 *
+GRC_ArchaioLimani-37_1_T-8 *
+GRC_ArchaioLimani-41_1_T-2 *
+GRC_ArchaioLimani-41_1_T-3
+GRC_ArchaioLimani-41_1_T-6 *
+GRC_ArchaioLimani-43_1_T-1
+GRC_ArchaioLimani-44_1_T-17 *
+GRC_ArchaioLimani-45_1_T-1
+GRC_ArchaioLimani-46_1_T-2 *
+GRC_ArchaioLimani-47_1_T-4 *
+GRC_ArchaioLimani-48_1_T-1 *
+GRC_ArchaioLimani-49_1_T-10 *
+GRC_ArchaioLimani-49_1_T-7
+GRC_ArchaioLimani-55_1_T-4
+GRC_ArchaioLimani-61_1_T-4 *
+GRC_ArchaioLimani-70_1_T-1 *
+GRC_ArchaioLimani-72_1_T-14 *
+GRC_ArchaioLimani-72_1_T-8 *
+GRC_ArchaioLimani-73_1_T-1 *
+GRC_ArchaioLimani-77_1_T-7 *
+GRC_ArchaioLimani-83_1_T-3 *
+GRC_ArchaioLimani-84_1_T-2
+GRC_ArchaioLimani-84_1_T-3
+GRC_ArchaioLimani-85_1_T-11 *
+GRC_ArchaioLimani-85_1_T-17
+GRC_ArchaioLimani-85_1_T-8 *
+GRC_ArchaioLimani-95_1_T-17 *
+GRC_NeaSmyrni-104_1_T-7 *
+GRC_NeaSmyrni-105_1_T-2
+GRC_NeaSmyrni-109_1_T-6 *
+GRC_NeaSmyrni-115_1_T-2
+GRC_NeaSmyrni-115_1_T-8
+GRC_NeaSmyrni-116_1_T-1 *
+GRC_NeaSmyrni-116_1_T-2 *
+GRC_NeaSmyrni-116_1_T-5 *
+GRC_NeaSmyrni-117_1_T-3 *
+GRC_NeaSmyrni-117_1_T-6
+GRC_NeaSmyrni-123_1_T-10 *
+GRC_NeaSmyrni-125_1_T-7
+GRC_NeaSmyrni-128_1_T-21 *
+GRC_NeaSmyrni-128_1_T-23
+GRC_NeaSmyrni-128_1_T-24
+GRC_NeaSmyrni-128_1_T-30
+GRC_NeaSmyrni-128_1_T-38
+GRC_NeaSmyrni-128_1_T-5 *
+GRC_NeaSmyrni-132_1_T-1
+GRC_NeaSmyrni-132_1_T-12
+GRC_NeaSmyrni-132_1_T-13 *
+GRC_NeaSmyrni-132_1_T-15
+GRC_NeaSmyrni-132_1_T-18
+GRC_NeaSmyrni-132_1_T-21
+GRC_NeaSmyrni-132_1_T-41
+GRC_NeaSmyrni-132_1_T-5 *
+GRC_NeaSmyrni-132_1_T-8
+GRC_NeaSmyrni-133_1_T-2 *
+GRC_NeaSmyrni-150_1_T-2 *
+GRC_NeaSmyrni-154_1_T-2 *
+GRC_NeaSmyrni-154_1_T-3 *
+GRC_NeaSmyrni-154_1_T-8 *
+GRC_NeaSmyrni-15_1_T-6
+GRC_NeaSmyrni-15_1_T-7
+GRC_NeaSmyrni-16_1_T-5 *
+GRC_NeaSmyrni-172_1_T-1 *
+GRC_NeaSmyrni-19_1_T-10 *
+GRC_NeaSmyrni-19_1_T-2
+GRC_NeaSmyrni-19_1_T-5 *
+GRC_NeaSmyrni-1_1_T-4 *
+GRC_NeaSmyrni-25_1_T-4
+GRC_NeaSmyrni-30_1_T-2
+GRC_NeaSmyrni-30_1_T-27
+GRC_NeaSmyrni-30_1_T-33
+GRC_NeaSmyrni-31_1_T-12 *
+GRC_NeaSmyrni-33_1_T-3 *
+GRC_NeaSmyrni-38_1_T-9 *
+GRC_NeaSmyrni-47_1_T-13
+GRC_NeaSmyrni-48_1_T-11
+GRC_NeaSmyrni-48_1_T-4
+GRC_NeaSmyrni-48_1_T-5
+GRC_NeaSmyrni-4_1_T-8 *
+GRC_NeaSmyrni-51_1_T-3
+GRC_NeaSmyrni-54_1_T-2 *
+GRC_NeaSmyrni-57_1_T-6 *
+GRC_NeaSmyrni-58_1_T-6 *
+GRC_NeaSmyrni-59_1_T-3 *
+GRC_NeaSmyrni-5_1_T-4 *
+GRC_NeaSmyrni-63_1_T-11 *
+GRC_NeaSmyrni-71_1_T-20 *
+GRC_NeaSmyrni-71_1_T-9
+GRC_NeaSmyrni-73_1_T-10 *
+GRC_NeaSmyrni-73_1_T-11
+GRC_NeaSmyrni-73_1_T-26
+GRC_NeaSmyrni-73_1_T-30 *
+GRC_NeaSmyrni-76_1_T-14 *
+GRC_NeaSmyrni-87_1_T-1
+GRC_NeaSmyrni-88_1_T-1 *
+GRC_NeaSmyrni-90_1_T-2
+GRC_NeaSmyrni-96_1_T-1 *
+GRC_NeaSmyrni-97_1_T-3
+GRC_NeaSmyrni-98_1_T-1 *
+GRC_NeaSmyrni-98_1_T-10 *
+GRC_Perama-1_2_T-1 *
+GRC_Perama-2_2_T-1
+GRC_Perama-7_1_T-1 *
+HRV_Pula-16_3_T-1 *
+HRV_Pula-27_3_T-1
+HRV_Pula-34_7_T-1 *
+HRV_Pula-4_1_T-1 *
+HRV_Pula-7_2_T-1 *
+ITA_CarpiCentro-2_2_T-1
+ITA_CarpiCentro-9_6_T-1 *
+ITA_Empoli-2_1_T-1
+ITA_Empoli-2_5_T-1
+ITA_Empoli-5_4_T-1
+ITA_Empoli-7_1_T-1
+ITA_Empoli-7_2_T-1 *
+ITA_Segrate-1_1_T-1
+ITA_Siderno-3_2_T-1 *
+ITA_Siderno-3_3_T-1 *
+ITA_Siderno-3_4_T-1
+ITA_Siderno-5_3_T-1 *
+ITA_Siderno-8_2_T-1
+PRI_Barceloneta-3_1_T-1 *
+PRI_Barceloneta-3_2_T-1 *
+RUS_Bicycle-1_1_T-1 *
+RUS_Bicycle-6_1_T-1
+USA_Austin-10_15_T-1 *
+USA_Austin-10_5_T-1 *
+USA_Austin-10_7_T-1
+USA_Austin-24_25_T-1 *
+USA_Austin-24_2_T-1 *
+USA_Austin-25_12_T-1 *
+USA_Austin-25_13_T-1 *
+USA_Austin-25_14_T-1 *
+USA_Austin-25_17_T-1
+USA_Austin-25_28_T-1 *
+USA_Austin-25_33_T-1 *
+USA_Austin-25_5_T-1
+USA_Austin-36_17_T-1 *
+USA_Austin-36_6_T-1
+USA_Austin-46_4_T-1 *
+USA_Austin-52_26_T-1 *
+USA_Austin-52_37_T-1
+USA_Austin-52_45_T-1 *
+USA_Austin-57_17_T-1 *
+USA_Austin-58_19_T-1 *
+USA_Austin-58_31_T-1 *
+USA_Austin-5_12_T-1
+USA_Austin-64_12_T-1 *
+USA_Austin-64_13_T-1 *
+USA_Austin-64_6_T-1
+USA_Austin-64_7_T-1
+USA_Austin-65_5_T-1 *
+USA_Austin-68_7_T-1
+USA_Austin-77_10_T-1 *
+USA_Austin-77_20_T-1 *
+USA_Austin-77_22_T-1 *
+USA_Austin-77_3_T-1 *
+USA_Austin-8_17_T-1 *
+USA_Austin-8_30_T-1 *
+USA_Austin-8_33_T-1 *
+USA_Austin-8_35_T-1 *
+USA_Austin-8_7_T-1 *
+USA_NewYork-105_1_T-1 *
+USA_NewYork-55_6_T-1 *
+USA_Phoenix-14_12_T-1 *
+USA_Phoenix-14_25_T-1 *
+USA_Phoenix-14_26_T-1 *
+USA_Phoenix-16_1_T-1 *
+USA_Phoenix-17_10_T-1 *
+USA_Phoenix-17_14_T-1 *
+USA_Phoenix-17_35_T-1 *
+USA_Phoenix-17_43_T-1 *
+USA_Phoenix-17_6_T-1 *
+USA_Phoenix-26_1_T-1 *
+USA_Phoenix-2_15_T-1 *
+USA_Phoenix-3_15_T-1 *
+USA_Phoenix-42_17_T-1
+USA_Phoenix-42_8_T-1 *
+USA_Phoenix-43_6_T-1 *
+USA_Phoenix-48_13_T-1 *
+USA_Phoenix-48_2_T-1 *
+USA_Phoenix-51_17_T-1 *
+USA_Phoenix-51_8_T-1 *
+USA_Phoenix-64_29_T-1 *
+USA_Phoenix-64_9_T-1 *
+USA_Phoenix-67_27_T-1 *
+USA_Phoenix-67_35_T-1 *
+USA_Phoenix-75_29_T-1 *
+USA_Phoenix-7_2_T-1 *
+USA_Phoenix-7_31_T-1 *
+USA_Phoenix-8_17_T-1 *
+USA_Phoenix-8_44_T-1 *
+USA_US101-13_4_T-1 *
+USA_Washington-12_14_T-1 *
+USA_Washington-12_15_T-1 *
+USA_Washington-12_29_T-1 *
+USA_Washington-12_31_T-1 *
+USA_Washington-12_37_T-1 *
+USA_Washington-12_9_T-1 *
+USA_Washington-16_1_T-1 *
+USA_Washington-20_15_T-1 *
+USA_Washington-20_18_T-1 *
+USA_Washington-28_11_T-1 *
+USA_Washington-28_22_T-1 *
+USA_Washington-28_23_T-1 *
+USA_Washington-28_36_T-1 *
+USA_Washington-28_52_T-1 *
+USA_Washington-28_8_T-1 *
+USA_Washington-32_13_T-1 *
+USA_Washington-32_18_T-1 *
+USA_Washington-32_36_T-1 *
+USA_Washington-32_46_T-1 *
+USA_Washington-32_56_T-1 *
+USA_Washington-34_15_T-1 *
+USA_Washington-34_17_T-1 *
+USA_Washington-34_2_T-1 *
+USA_Washington-3_16_T-1 *
+USA_Washington-5_13_T-1 *
+USA_Washington-5_14_T-1 *
