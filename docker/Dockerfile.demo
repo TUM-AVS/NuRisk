@@ -1,0 +1,51 @@
+# CPU image for NuRisk stages 1-5 (the root Dockerfile is the CUDA image for stage 6, fine-tuning).
+#
+# Build (from the repository root):
+#   docker build -f docker/Dockerfile.demo -t osrr/tum-avs__nurisk:demo .
+# Fetch the reference data once (about 250 MB, no login) into a folder <data>:
+#   mkdir -m 777 <data> && docker run --rm -v <data>:/data osrr/tum-avs__nurisk:demo fetch
+# Run stages 1-5 and compare with the published dataset:
+#   docker run --rm -v <data>:/data osrr/tum-avs__nurisk:demo
+#
+# The scripts of the repository have fixed /home/yuan/Risk/... paths, so the
+# image has a user and folders with these names; no upstream file is changed.
+FROM python:3.11-slim-bookworm
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+      build-essential git ca-certificates libgomp1 libgl1 libglib2.0-0 libglu1-mesa \
+    && rm -rf /var/lib/apt/lists/*
+
+# Stage 1: Frenetix planner 2024.4, versions of its poetry.lock (torch: CPU wheel).
+# build-essential is for polygon3, which has no wheel.
+RUN pip install --no-cache-dir --retries 10 --timeout 60 \
+      numpy==1.26.4 scipy==1.13.1 pandas==2.0.3 matplotlib==3.8.4 shapely==2.0.6
+RUN pip install --no-cache-dir --retries 10 --timeout 60 \
+      commonroad-io==2024.2 commonroad-drivability-checker==2024.1 \
+      commonroad-route-planner==2024.2.1 commonroad-vehicle-models==3.0.2 \
+      frenetix==0.4.0 onnxruntime==1.18.1 omegaconf==2.3.0 methodtools==0.4.7 \
+      imageio==2.34.2 psutil==6.0.0 rich==13.7.1 triangle==20230923
+RUN pip install --no-cache-dir --retries 10 --timeout 60 pygeos==0.14
+RUN pip install --no-cache-dir --retries 10 --timeout 60 \
+      --index-url https://download.pytorch.org/whl/cpu torch==2.2.2+cpu
+RUN pip install --no-cache-dir --retries 10 --timeout 60 \
+      numpy==1.26.4 opencv-python-headless==4.10.0.84 wale-net==3.0.3
+# Stage 5 and the comparison
+RUN pip install --no-cache-dir --retries 10 --timeout 60 \
+      datasets==3.0.1 huggingface_hub==0.25.2 pyarrow==17.0.0 aiohttp==3.10.10 \
+      scikit-learn==1.5.2 tqdm==4.66.5 pillow==10.4.0
+
+RUN useradd -m yuan \
+    && git clone https://github.com/TUM-AVS/Frenetix-Motion-Planner.git /opt/frenetix \
+    && git -C /opt/frenetix checkout -q fc6e7708 \
+    && mkdir -p /home/yuan/Risk/Data_collection /home/yuan/Risk/collision \
+                /home/yuan/Risk/json_scenarios /home/yuan/Risk/logs_new \
+                /path/to/qwen_finetune_output /data \
+    && ln -s logs_new /home/yuan/Risk/logs \
+    && chown -R yuan:yuan /opt/frenetix /path/to /data /home/yuan
+
+COPY --chown=yuan:yuan . /home/yuan/Risk/Data_collection
+USER yuan
+ENV MPLBACKEND=Agg PYTHONUNBUFFERED=1
+WORKDIR /home/yuan/Risk/Data_collection
+ENTRYPOINT ["bash", "docker/demo/entrypoint.sh"]
+CMD ["demo"]
